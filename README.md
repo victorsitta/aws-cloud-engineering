@@ -122,30 +122,6 @@ Monitoramento e observabilidade:
 
 Além das documentações dos serviços, este repositório contém exemplos de arquiteturas utilizando componentes AWS.
 
-
-Exemplo:
-
-```
-Usuário
-
-   ↓
-
-Aplicação Web
-
-   ↓
-
-API
-
-   ↓
-
-Serviços AWS
-
-   ↓
-
-Banco de Dados
-```
-
-
 As arquiteturas são documentadas considerando:
 
 - Escalabilidade
