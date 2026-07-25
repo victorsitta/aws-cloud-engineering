@@ -181,42 +181,6 @@ aws-cloud-engineering
 └── README.md
 ```
 
-
----
-
-# 📝 Padrão das documentações
-
-
-Cada serviço possui documentação contendo:
-
-
-## O que é
-
-Explicação do serviço e sua finalidade.
-
-
-## Como funciona
-
-Descrição da arquitetura e funcionamento.
-
-
-## Quando utilizar
-
-Principais cenários de uso.
-
-
-## Boas práticas
-
-Recomendações para utilização segura e eficiente.
-
-
-## Exemplos
-
-Casos práticos e arquiteturas.
-
-
----
-
 # 🚀 Conhecimentos aplicados
 
 
